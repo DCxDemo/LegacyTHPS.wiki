@@ -1,5 +1,5 @@
 
-### Scripts ###
+# Scripts
 
 A function, procedure or script is defined as follows:
 
