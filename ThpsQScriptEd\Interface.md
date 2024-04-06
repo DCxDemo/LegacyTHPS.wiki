@@ -1,9 +1,12 @@
 [[Return to ThpsQScriptEd|ThpsQScriptEd]]
 
+## Contents
 * [Interface](#interface)
-* [Settings - Import](#import)
-* [Settings - Exort](#export)
-
+* [Settings](#settings)
+  * [Import](#import)
+  * [Export](#export)
+  * [Behaviour](#behaviour)
+  * [External editor](#external-editor)
 
 ## Interface
 * File -> Open: Fires a dialog window to locate a Q or QB file. Bound to Ctrl+O
