@@ -1,6 +1,6 @@
 [[Return to ThpsQScriptEd|ThpsQScriptEd]]
 
-qScript opcode reference
+## qScript opcode reference table
 
 |Value|Name|Game support|Comment|
 |---|---|---|---|
