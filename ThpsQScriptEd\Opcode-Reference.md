@@ -39,9 +39,21 @@
 |0x20|Begin|THPS3|Repetition loop opening bracket
 |0x21|Repeat|THPS3|Repetition loop condition
 |0x22|Break|THPS3|Repetiton loop break
-|0x23|Script | THPS3 | Script opening bracket |
-|0x24|End Script | THPS3 | Script closing bracket |
-|0x25|If| THPS3 | If clause opening operator |
-|0x25|Else| THPS3 | If clause otherwise operator |
-|0x25|Else if| THPS3 | If clause else if operator |
-|0x25|End if| THPS3 | If clause closing operator |
+|0x23|Script | THPS3 | Script opening bracket|
+|0x24|End Script | THPS3 | Script closing bracket|
+|0x25|If| THPS3 | If clause opening operator|
+|0x26|Else| THPS3 | If clause otherwise operator|
+|0x27|Else if| THPS3 | If clause else if operator|
+|0x28|End if| THPS3 | If clause closing operator|
+|0x29|Return|THPS4?|Script termination operator|
+|0x2A|Reserved?| ? | |
+|0x2B|Hash symbol table entry| THPS3 | A debug feature, stores Hash symbol/string key/value pair in the file. Can be omitted in "release" mode, but must be present in case prefix checking funcs are used in THPS3.|
+|0x2C|All parent script params|THPS3|Operator used to pass all parent script params (<...>)|
+|0x2D|Parent script param|THPS3|Operator used to pass a single param (<param>)|
+|0x2E|Jump|THPS3|Jump operator within the random clause. (@)|
+|0x2F|Random|THPS3|Defines random code branching based on following jump operators|
+|0x30|Random Range|THPS3|Returns random float value between the given range|
+|0x31|Reserved?| ? | |
+|0x32|Or|THPS4?|Logical addition (OR)|
+|0x33|And|THPS4?|Logical multiplication (AND)|
+|0x39|And|THPS4?|Logical negation (NOT)|
