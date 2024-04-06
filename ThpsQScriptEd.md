@@ -5,7 +5,7 @@
 * [[qScript syntax reference|ThpsQScriptEd\Syntax Reference]]
 * [[Interface|ThpsQScriptEd\Interface]]
 * [[Settings|ThpsQScripted\Settings]]
-* [[Compatibility|ThpsQScriptEd\Compatibiliy]]
+* [[Compatibility|ThpsQScriptEd\Compatibility]]
 
 ## Bug reports
 Report bugs if found any, but please make sure it's the actual tool bug and not a missing closing bracket. provide a minimum viable script to reproduce the problem in your report.
