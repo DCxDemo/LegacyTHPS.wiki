@@ -2,8 +2,17 @@
 
 qScript opcode reference
 
-| Value | Name | Comment |
-|---|---|---|
-|0x00 | Terminator | End of the script |
-|0x01 | Debug line feed | End of the line (stores additional debug int value). Used in earlier games. |
-|0x02 | Line feed | End of the script (stores no additional values). Used in later games. |
+|Value|Name|Game support|Comment|
+|---|---|---|---|
+|0x00|Terminator | THPS3 | End of the script |
+|0x01|Line feed | THPS3 | End of the line (stores no additional values. Used in later games. |
+|0x02|Debug line feed | THPS3 | End of the script (stores additional debug int value) ). Used in earlier games. |
+|0x03|Struct | THPS3 | Struct opening bracket |
+|0x04|End Struct | THPS3 | Scruct closing bracket |
+|0x05|Array | THPS3 | Array opening bracket |
+|0x06|End Array | THPS3 | Array closing bracket |
+|0x07|Equals | THPS3 | Equals operator (=) |
+|0x08|Property | THPS4 | Class property accessor |
+|0x09|Comma | THPS4 | Array elements separator |
+|0x0A|Subtraction| THPS4 | Math: subtraction |
+|0x0A|Subtraction| THPS4 | Math: subtraction |
