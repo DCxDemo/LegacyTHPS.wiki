@@ -1,7 +1,7 @@
 [[Return to ThpsQScriptEd|ThpsQScriptEd]]
 
 ## Known bugs and unimplemented stuff
-* random inside another random - aka random(@random(@x @y) @z)
+* nested ```random``` calls - aka random(@random(@x @y) @z)
 * newer thug+ random
 * thug2+ ifs with offset
 * thug2+ endswitch?
