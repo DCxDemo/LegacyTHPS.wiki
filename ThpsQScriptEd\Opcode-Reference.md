@@ -18,5 +18,11 @@ qScript opcode reference
 |0x0B|Addition| THPS4 | Math: addition (+) |
 |0x0C|Division| THPS4 | Math: dividion (/) |
 |0x0D|Multiplication| THPS4 | Math: multiplication (*) |
-|0x0E|Opening round bracket| THPS4? | Used in condition checks |
-|0x0F|Closing round bracket| THPS4? | Used in condition checks |
+|0x0E|Condition| THPS4? | Used in condition checks |
+|0x0F|End condition| THPS4? | Used in condition checks |
+|0x10|Reserved?| ? | |
+|0x11|Reserved?| ? | |
+|0x0B|Less than| THPS4 | Math: < |
+|0x0B|Less than or equal| THPS4 | Math: <= |
+|0x0B|Greater than| THPS4 | Math: > |
+|0x0B|Greater than or equal| THPS4 | Math: >= |
