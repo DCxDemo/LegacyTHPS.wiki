@@ -2,9 +2,9 @@
 
 **Disclaimer**: _This tool is not ready for production. Do not edit important files without a backup. This tool is provided as is and there are no any guarantees given. Use this tool at your own risk._
 
-* [[ThpsQScriptEd\Syntax Reference|Syntax reference]]
-* [[ThpsQScriptEd\Interface|Interface]]
-* [[ThpsQScripted\Settings|Settings]]
+* [[Syntax reference|ThpsQScriptEd\Syntax Reference]]
+* [[Interface|ThpsQScriptEd\Interface]]
+* [[Settings|ThpsQScripted\Settings]]
 
 ## Known bugs and unsupported stuff ##
 * random inside another random - aka random(@random(@x @y) @z)
