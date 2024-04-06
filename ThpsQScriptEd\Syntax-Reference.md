@@ -86,9 +86,9 @@ Used in strings, these are supported: \' \" \\
 Basically means that 'Razor's Edge' will be presented as 'Razor\'s Edge' in script.
 
 ## Passing arguments/parameters
-you can pass a param using <>: SomeFunc myparam = <someparam>
-to pass everything given, use <...>: SomeFunc <...> 
-note that <...> is a keyword, you can't write < . . . >.
+you can pass a param using <>: ```SomeFunc myparam = <someparam>```
+to pass everything given, use <...>: ```SomeFunc <...>```
+note that ```<...>``` is a keyword, you can't write ```< . . . >```.
 
 ## Operators
 be careful, minus sign will only work with spaces.
@@ -107,11 +107,11 @@ _Be careful, if Not is present in the game as a function. This may break the int
 
 ## Class property and methods
 introduced in THPS4
-Skater:GetPosition
-Skater.Position
+```Skater:GetPosition```
+```Skater.Position```
 
 please note that due to these operators your symbols can't include : and .
-this requires thorough testing since this is not supported in THPS3.
+this requires thorough testing since this is not supported in THPS3 and possibly can break things.
 
 ## Random
 Random code is executed using this syntax:
@@ -133,8 +133,8 @@ It's being followed by a vector2 value instead of randomjumps @.
 ## NodeArray specific stuff
 ```Angle``` node param can be optionally visualized in degrees.
 The original vector value stores angles in radians. 
-so basically, while the code will look like: ```Angles = (180°, -180°, 180°)```
-it will compile into: ```Angles = (~3.1415, ~-3.1415, ~3.1415)```
+So basically, while the code will look like: ```Angles = (180°, -180°, 180°)```
+It will compile into: ```Angles = (~3.1415, ~-3.1415, ~3.1415)```
 see numeric types for radian math explanation.
 
 **!!! ATTENTION !!!**
