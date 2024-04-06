@@ -5,7 +5,7 @@
 4. [Numeric types](#numeric-types)
 5. [Vectors](#vectors)
 6. [Escape sentences](#escape-sentences)
-7. [Passing arguments/parameters](#passing-arguments/parameters)
+7. [Passing arguments/parameters](#passing-argumentsparameters)
 
 
 ## Scripts
