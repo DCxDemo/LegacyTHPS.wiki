@@ -1,6 +1,8 @@
 ## Contents
-* [Scripts](#scripts)
-* [Range values](#range-values)
+1. [Scripts](#scripts)
+2. [Range values](#range-values)
+3. [Comments](#comments)
+4. [Hash symbols](#hash-symbols)
 
 ## Scripts
 A function, procedure or script is defined as follows:
