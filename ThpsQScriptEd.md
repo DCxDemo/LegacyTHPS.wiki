@@ -1,4 +1,4 @@
-**ThpsQScripted** is meant to be a fast and lightweight qScript editor. Main goal for this project is to fully support the original Neversoft qScript syntax.
+**ThpsQScripted** is meant to be a fast and lightweight qScript editor. Main goal for this project is to fully support the original Neversoft qScript syntax. Keep in mind that this project focuses on THPS3, you can try it with other games, but don't really expect it to work due to newer unimplemented opcodes (refer to compatibility page below).
 
 **Disclaimer**: _This tool is not ready for production. Do not edit important files without a backup. This tool is provided as is and there are no any guarantees given. Use this tool at your own risk._
 
