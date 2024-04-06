@@ -9,6 +9,7 @@ Keep in mind that this project focuses on THPS3, you can try it with other games
 * [[Interface|ThpsQScriptEd\Interface]]
 * [[Settings|ThpsQScripted\Settings]]
 * [[Compatibility|ThpsQScriptEd\Compatibility]]
+* [[Opcode reference|ThpsQScriptEd\Opcode Reference]]
 
 ## Bug reports
 Report bugs if found any, but please make sure it's the actual tool bug and not a missing closing bracket. provide a minimum viable script to reproduce the problem in your report.
