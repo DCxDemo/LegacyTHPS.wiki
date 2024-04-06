@@ -22,7 +22,26 @@ qScript opcode reference
 |0x0F|End condition| THPS4? | Used in condition checks |
 |0x10|Reserved?| ? | |
 |0x11|Reserved?| ? | |
-|0x0B|Less than| THPS4 | Math: < |
-|0x0B|Less than or equal| THPS4 | Math: <= |
-|0x0B|Greater than| THPS4 | Math: > |
-|0x0B|Greater than or equal| THPS4 | Math: >= |
+|0x12|Less than| THPS4 | Math: < |
+|0x13|Less than or equal| THPS4 | Math: <= |
+|0x14|Greater than| THPS4 | Math: > |
+|0x15|Greater than or equal| THPS4 | Math: >= |
+|0x16|Hash symbol| THPS3 | Any variable/struct/array name etc.|
+|0x17|Integer|THPS3|An integer number|
+|0x18|Reserved?| ? | |
+|0x19|Reserved?| ? | |
+|0x1A|Float|THPS3|A float number|
+|0x1B|String|THPS3|Raw text data|
+|0x1C|Param string?|THPS3|?|
+|0x1D|Reserved?| ? | |
+|0x1E|Vector|THPS3|A three dimensional vector (0,0,0)|
+|0x1F|Pair|THPS3|A two dimensional vector (0,0)|
+|0x20|Begin|THPS3|Repetition loop opening bracket
+|0x21|Repeat|THPS3|Repetition loop condition
+|0x22|Break|THPS3|Repetiton loop break
+|0x23|Script | THPS3 | Script opening bracket |
+|0x24|End Script | THPS3 | Script closing bracket |
+|0x25|If| THPS3 | If clause opening operator |
+|0x25|Else| THPS3 | If clause otherwise operator |
+|0x25|Else if| THPS3 | If clause else if operator |
+|0x25|End if| THPS3 | If clause closing operator |
