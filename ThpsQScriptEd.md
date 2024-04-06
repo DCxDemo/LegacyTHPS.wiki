@@ -5,15 +5,7 @@
 * [[Syntax reference|ThpsQScriptEd\Syntax Reference]]
 * [[Interface|ThpsQScriptEd\Interface]]
 * [[Settings|ThpsQScripted\Settings]]
-
-## Known bugs and unsupported stuff ##
-* random inside another random - aka random(@random(@x @y) @z)
-* newer thug+ random
-* thug2+ ifs with offset
-* thug2+ endswitch?
-
-## Bug reports
-Report bugs if found any, but please make sure it's the actual tool bug and not a missing closing bracket. provide a minimum viable script to reproduce the problem in your report.
+* [[Compatibility|ThpsQScriptEd\Compatibiliy]]
 
 ### Understanding qScript
 qScript is a scripting language created by Neversoft for THPS game series. It was in use since the original release of THPS3 and was later used in most Neversoft games and derivatives of their engine (i.e. Disney's Skate Adventure, GUN, Guitar Hero, etc). The logic behind the script language was to let programmers change the game behaviour without changing actual low-level C++ code. Game parses compiled script files at runtime and calls various game functions corresponding to the scenario described in loaded scripts. This basically allows players to mod the game.
