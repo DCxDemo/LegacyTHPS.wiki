@@ -56,4 +56,4 @@
 |0x31|Reserved?| ? | |
 |0x32|Or|THPS4?|Logical addition (OR)|
 |0x33|And|THPS4?|Logical multiplication (AND)|
-|0x39|And|THPS4?|Logical negation (NOT)|
+|0x39|Not|THPS4?|Logical negation (NOT)|
