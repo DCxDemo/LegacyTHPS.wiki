@@ -10,7 +10,7 @@
 9. [Class property and methods](#class-property-and-methods)
 10. [Random](#random)
 11. [Random range](#random-range)
-12. [Node Array specific stuff](#node-array-specific-stuff)
+12. [NodeArray specific stuff](#nodearray-specific-stuff)
 
 ## Scripts
 A function, procedure or script is defined as follows:
