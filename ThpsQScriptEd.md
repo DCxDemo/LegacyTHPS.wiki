@@ -22,7 +22,7 @@ There are some unfinished ideas too with random bits of code and files here and 
 Use issues to report bugs if found any, but please make sure it's the actual tool bug and not something like a missing closing bracket. Provide a minimum viable script to reproduce the problem along with your report.
 
 ## Cheers to
-* vadru for awesome thps modding stuff.
+* vadru for awesome thps modding stuff. (https://github.com/Vadru93)
 * inoX for writing THQBEditor (assisted by vadru)
-* TnT for bringing attention to THPS 2003 BAK files
+* TnT for bringing attention to THPS 2003 BAK files (https://tnthps.us/)
 * everyone who ever contributed to the QB format research
