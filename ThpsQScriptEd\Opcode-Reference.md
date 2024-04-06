@@ -61,3 +61,6 @@
 |0x3D|End Switch| THPS4? | Switch clause closing operator|
 |0x3E|Case| THPS4? | Switch clause condition operator|
 |0x3F|Default| THPS4? | Switch clause default branch operator|
+|0x47|If jump| THUG2 | If clause opening operator with the jump offset |
+|0x48|Else jump| THUG2 | If clause otherwise operator with the jump offset |
+|0x49|End switch jump? | THUG2 | Switch clause closing operator with offset?? |
