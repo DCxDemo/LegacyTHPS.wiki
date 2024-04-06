@@ -2,6 +2,10 @@
 
 ## Contents
 * [Interface](#interface)
+  * [File menu](#file-menu)
+  * [Tools menu](#tools-menu)
+  * [Editor menu](#editor-menu)
+  * [Help menu](#help-menu)
 * [Settings](#settings)
   * [Import](#import)
   * [Export](#export)
