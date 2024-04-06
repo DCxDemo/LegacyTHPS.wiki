@@ -13,9 +13,8 @@ Keep in mind that this project focuses on THPS3, you can try it with other games
 ## Bug reports
 Report bugs if found any, but please make sure it's the actual tool bug and not a missing closing bracket. provide a minimum viable script to reproduce the problem in your report.
 
-### Cheers to ###
-
-vadru for awesome thps modding stuff.
-inoX for writing THQBEditor (assisted by vadru).
-TnT for bringing attention to THPS 2003 BAK files.
-everyone who ever contributed to the QB format.
+## Cheers to
+* vadru for awesome thps modding stuff.
+* inoX for writing THQBEditor (assisted by vadru)
+* TnT for bringing attention to THPS 2003 BAK files
+* everyone who ever contributed to the QB format
