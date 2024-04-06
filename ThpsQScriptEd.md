@@ -1,34 +1,15 @@
-QScripted documentation
+**ThpsQScripted** is meant to be a fast and lightweight qScript editor. Main goal for this project is to fully support the original Neversoft qScript syntax.
 
-2018, DCxDemo*.
+**Disclaimer**: _This tool is not ready for production. Do not edit important files without a backup. This tool is provided as is and there are no any guarantees given. Use this tool at your own risk._
 
-QScripted is meant to be a fast and lightweight qScript editor. Main goal for this project is to fully support the original qScript syntax.
+## Known bugs and unsupported stuff ##
+* random inside another random - aka random(@random(@x @y) @z)
+* newer thug+ random
+* thug2+ ifs with offset
+* thug2+ endswitch?
 
-!===================Disclaimer====================!
-!                                                 !
-! Warning! This tool is not ready for production. !
-! Do not edit important files without a backup.   !
-!                                                 !
-! This tool is provided as is and there are no    !
-! any guarantees given. Use this tool at your     !
-! own risk.                                       !
-!                                                 !
-!=================================================!
-
-### Known bugs and unsupported stuff ###
-
-random inside another random aka random(@random(@x @y) @z)
-newer thug+ random
-thug2+ ifs with offset
-thug2+ endswitch?
-
-
-### Bug reports ###
-
-Report bugs if found any, but please make sure it's the actual tool bug
-and not a missing closing bracket. provide a minimum viable script to
-reproduce the problem in your report.
-
+## Bug reports
+Report bugs if found any, but please make sure it's the actual tool bug and not a missing closing bracket. provide a minimum viable script to reproduce the problem in your report.
 
 ### Understanding qScript ###
 
