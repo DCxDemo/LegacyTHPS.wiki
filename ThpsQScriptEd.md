@@ -12,7 +12,7 @@ Keep in mind that this project focuses on THPS3, you can try it with other games
 * [[Opcode reference|ThpsQScriptEd\Opcode Reference]]
 
 ## Bug reports
-Report bugs if found any, but please make sure it's the actual tool bug and not a missing closing bracket. provide a minimum viable script to reproduce the problem in your report.
+Use issues to report bugs if found any, but please make sure it's the actual tool bug and not something like a missing closing bracket. Provide a minimum viable script to reproduce the problem along with your report.
 
 ## Cheers to
 * vadru for awesome thps modding stuff.
