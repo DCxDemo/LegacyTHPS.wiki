@@ -4,7 +4,7 @@
 
 qScript was an advanced general-purpose replacement for the trigger files approach in the Apocalypse engine, used for NodeArrays in early THPS games.
 
-We know what the original language looked like due to several developer oversights. Japanese version of THPS4 contains some debug scripts, likely being localized for the market. It was erroneously saved with .BAK extension and successfully dumped to the master copy of the game. Another leak is the THUG1 source code, containing the source to all the scripts in the game.
+We know what the original language looked like due to several developer oversights. Japanese version of THPS4 contains some debug scripts, likely being localized for the market. It was erroneously saved with .BAK extension and successfully dumped to the master copy of the game. Another leak is the THUG1 source code, containing the source of all scripts in the game.
 
 On the data level, qScript compiles to a binary bytecode file with a qb extension (probably stands for Q binary). There is a set of operations available, bound to specific opcodes. The basic structure of the file is as follows:
 
