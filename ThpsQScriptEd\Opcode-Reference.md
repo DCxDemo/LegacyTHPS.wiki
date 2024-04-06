@@ -16,7 +16,7 @@
 |0x09|Comma | THPS4 | Array elements separator |
 |0x0A|Subtraction| THPS4 | Math: subtraction (-) |
 |0x0B|Addition| THPS4 | Math: addition (+) |
-|0x0C|Division| THPS4 | Math: dividion (/) |
+|0x0C|Division| THPS4 | Math: division (/) |
 |0x0D|Multiplication| THPS4 | Math: multiplication (*) |
 |0x0E|Condition| THPS4? | Used in condition checks |
 |0x0F|End condition| THPS4? | Used in condition checks |
