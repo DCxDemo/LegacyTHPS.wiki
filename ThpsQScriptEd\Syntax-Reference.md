@@ -1,3 +1,5 @@
+[[Return to ThpsQScriptEd|ThpsQScriptEd]]
+
 ## Contents
 1. [Scripts](#scripts)
 2. [Range values](#range-values)
