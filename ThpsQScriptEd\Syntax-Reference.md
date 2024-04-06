@@ -1,5 +1,4 @@
 ## Scripts
-
 A function, procedure or script is defined as follows:
 
 ```
@@ -8,92 +7,77 @@ script <scriptname> [params]
 endscript
 ```
 
-# Range values
-
+## Range values
 There are various range values defined using various brackets
 
-someStruct = { value0 = 0 value1 = 1 value2 = 2 } 
+```someStruct = { value0 = 0 value1 = 1 value2 = 2 }```
 
-someArray = [ { struct1 } { struct2 } ]
+```someArray = [ { struct1 } { struct2 } ]```
 
-someVector = (0.1, 0.2, 0.3)
+```someVector = (0.1, 0.2, 0.3)```
 
-random ( @val1 @val2)
+```random ( @val1 @val2)```
  
+## Comments
+commenting is supported:
 
-### Comments ###
-
-commenting is supported
-
-;this is a comment
-//this is a comment too
+```;this is a comment```
+```//this is a comment too```
+```
 /*
 multi line comments
-are not supported yet
+are not supported yet, unfortunately
 */
+```
 
-comments are only saved in q source and completely discarded in qb
-keep in mind that if you don't check "remove trailing new lines,
-qb file will contain an extra newline opcode for every comment line.
+Comments are only saved in q source file and completely discarded in compiled qb.
+Keep in mind that if you don't tick the "remove trailing new lines" checkbox, qb file will contain an extra newline opcode for every comment line.
 
+## Hash symbol
+_Trivia: Neversoft used a variant of crc32 hashing algorithm to create a kind of hash map of every single object name in the game. This allows to find objects by just comparing 2 uint values instead of entire strings. This, however, is vulnerable to unintended collisions, when 2 different strings generate same checksum._
 
-### Hash symbol ###
+Every string that was not recognized as a keyword or operator will be turned into a "hash symbol".
+Generally you should use no spaces in your variable names, however, if you'd want to include a space there, a special hash operator exists for those:
+```#"string to hash"```
 
-every string that was not recognized as a keyword or operator will be turned into a symbol
-if a string contains space symbol, there is hash operator for those:
-#"string to hash"
+For words without spaces it doesn't matter whether you'll write it or not, anything not validated as being an opcode/param/etc becomes a hash symbol in the end, hence writing ```testword``` is equal to ```#"testword"```.
 
-for words without spaces it doesn't matter whether you'll write it or not 
+## Numeric types
+* 1 is parsed as int
+* -2 is parsed as int
+* .5 is parsed as float
+* -1.5 is parsed as float too
 
-testword is equal to #"testword"
+* 90° is an angle in degrees. it is converted to float value in radians.
+_rad = deg / 180 * Pi._
 
+By default all float values decompile with at least 1 decimal zero, which means
+1 was int in the original QB and 1.0 is originally float
 
-### Numeric types ###
+## Vectors
+Vectors are defined as 2 or 3 embraced comma separated numeric values:
+* (0, 0)
+* (640, 480)
+* (1.0, -1.0)
+* (255.0, 255.0, 255.0)
+* (45°, -90°, 180°)
 
-1 is parsed as int
--2 is parsed as int
-.5 is parsed as float
--1.5 is parsed as float too
+_Keep in mind there is no vector4 and above._
+_(0, 0, 0, 0) will be converted as is: open bracket, num, comma, num, comma, etc._
 
-90° is an angle in degrees. it is converted to float value in radians.
-rad = deg / 180 * Pi.
-
-by default all float values will decompile with at least 1 decimal zero, which means
-1 is originally int and 1.0 is originally float
-
-
-### Vectors ###
-
-vectors are defined as 2 or 3 embraced comma separated numeric values:
-(0, 0)
-(640, 480)
-(1.0, -1.0)
-(255.0, 255.0, 255.0)
-(45°, -90°, 180°)
-
-keep in mind there is no vector4 and above.
-
-(0, 0, 0, 0) will be converted as is: open bracket, num, comma, num, comma, etc.
-
-
-### Escape sentences ###
-
+## Escape sentences
 Used in strings, these are supported: \' \" \\
 Basically means that 'Razor's Edge' will be presented as 'Razor\'s Edge' in script.
 
-
-### Passing arguments/parameters ###
-
+## Passing arguments/parameters
 you can pass a param using <>: SomeFunc myparam = <someparam>
 to pass everything given, use <...>: SomeFunc <...> 
 note that <...> is a keyword, you can't write < . . . >.
 
-
-### Operators ###
-
+## Operators
 be careful, minus sign will only work with spaces.
-i--5 - incorrect. will compile into symbol "i--5"
-i - -5 - correct. will compile to symbol "i", opcode minus, int -5
+```i--5``` - incorrect. will compile into symbol "i--5"
+```i - -5``` - correct. will compile to symbol "i", opcode minus, int -5
 
 other math operators work without spaces just fine
 i+5 aka i + 5 aka i+ 5 aka i +5
@@ -103,10 +87,9 @@ x and y aka x && y, but not x&&y
 x or y aka x || y , but not x||y
 
 not x aka !x , this one works without space
-
+_Be careful, if Not is present in the game as a function. This may break the intended logic._
 
 ### Class property and methods ###
-
 introduced in THPS4
 Skater:GetPosition
 Skater.Position
@@ -114,47 +97,41 @@ Skater.Position
 please note that due to these operators your symbols can't include : and .
 this requires thorough testing since this is not supported in THPS3.
 
+## Random
+Random code is executed using this syntax:
 
-### Random ###
+```dostuff somepram = random( @1 @2 @3 )```
 
-random code is executed using this syntax
+There are more random functions including ```random, randomnorepeat, randompermute, (someotherrandom)```
 
-dostuff somepram = random( @1 @2 @3 )
+_! currently you can't use random inside another random, it won't compile correctly. !_
 
-different randoms include random, randomnorepeat, randompermute, (someotherrandom)
+## Randomrange
 
-! currently you can't use random inside another random, it won't compile correctly. !
-
-
-### Randomrange ###
-
-randomrange is a different type of random.
+```randomrange``` is a different type of random.
 it simply generates a random float value within the range.
 It's being followed by a vector2 value instead of randomjumps @.
 
-randomRange (0.5, 10.5)
+```randomRange (0.5, 10.5)```
 
-
-### NodeArray specific stuff ###
-
-Angle node param can be optionally visualized in degrees.
+## NodeArray specific stuff
+```Angle``` node param can be optionally visualized in degrees.
 The original vector value stores angles in radians. 
-so basically, while the code will look like: Angles = (180°, -180°, 180°)
-it will compile into: Angles = (~3.1415, ~-3.1415, ~3.1415)
+so basically, while the code will look like: ```Angles = (180°, -180°, 180°)```
+it will compile into: ```Angles = (~3.1415, ~-3.1415, ~3.1415)```
 see numeric types for radian math explanation.
 
-!!! ATTENTION !!!
-
+**!!! ATTENTION !!!**
 This tool replaces link indices in NodeArray with the actual node name.
 for this to work correctly, every node must have a name, and the same
-file should contain TriggerScripts array defined AFTER NodeArray.
+file should contain ```TriggerScripts``` array defined AFTER ```NodeArray```, which is true for any original nodeArray.
 
-This feature allows you to easily reorder nodes in the array as you don't
-have to care about the correct indices anymore.
-
+This feature allows you to easily reorder nodes in the array as you don't have to care about the correct indices anymore.
+```
 NodeArray = [
   { Position = (0,10,0) Name = Node01 Class = RailNode }
   { Position = (0,20,0) Name = Node02 Class = RailNode Links = [ Node01 ] }
   //will actually compile to { Position = (0,20,0) Name = Node02 Class = RailNode Links = [ 0 ] }
   //cause Node01 index is 0 in this array
 ]
+```
