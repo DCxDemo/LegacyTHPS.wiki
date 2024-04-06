@@ -1,6 +1,7 @@
 [[Return to ThpsQScriptEd|ThpsQScriptEd]]
 
 ## Contents
+* [Understanding qScript](#understanding-qscript)
 1. [Scripts](#scripts)
 2. [Range values](#range-values)
 3. [Comments](#comments)
