@@ -1,14 +1,14 @@
-
-# Scripts
+## Scripts
 
 A function, procedure or script is defined as follows:
 
+```
 script <scriptname> [params]
   [some code]
 endscript
+```
 
-
-### Range values ###
+# Range values
 
 There are various range values defined using various brackets
 
