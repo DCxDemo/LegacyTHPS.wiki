@@ -1,4 +1,6 @@
+[[Return to ThpsQScriptEd|ThpsQScriptEd]]
 
+qScript opcode reference
 
 | Value | Name | Comment |
 |---|---|---|
