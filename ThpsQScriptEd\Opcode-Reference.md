@@ -57,3 +57,7 @@
 |0x32|Or|THPS4?|Logical addition (OR)|
 |0x33|And|THPS4?|Logical multiplication (AND)|
 |0x39|Not|THPS4?|Logical negation (NOT)|
+|0x3C|Switch| THPS4? | Switch clause opening operator|
+|0x3D|End Switch| THPS4? | Switch clause closing operator|
+|0x3E|Case| THPS4? | Switch clause condition operator|
+|0x3F|Default| THPS4? | Switch clause default branch operator|
