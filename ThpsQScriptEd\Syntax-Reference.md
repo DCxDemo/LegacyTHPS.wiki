@@ -6,7 +6,8 @@
 5. [Vectors](#vectors)
 6. [Escape sentences](#escape-sentences)
 7. [Passing arguments/parameters](#passing-argumentsparameters)
-
+8. [Operators](#operators)
+9. [Class property and methods](#class-property-and-methods)
 
 ## Scripts
 A function, procedure or script is defined as follows:
@@ -99,7 +100,7 @@ x or y aka x || y , but not x||y
 not x aka !x , this one works without space
 _Be careful, if Not is present in the game as a function. This may break the intended logic._
 
-### Class property and methods ###
+## Class property and methods
 introduced in THPS4
 Skater:GetPosition
 Skater.Position
