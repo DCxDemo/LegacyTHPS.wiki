@@ -2,7 +2,10 @@
 1. [Scripts](#scripts)
 2. [Range values](#range-values)
 3. [Comments](#comments)
-4. [Hash symbols](#hash-symbols)
+4. [Numeric types](#numeric-types)
+5. [Vectors](#vectors)
+6. [Escape sentences](#escape-sentences)
+
 
 ## Scripts
 A function, procedure or script is defined as follows:
@@ -39,7 +42,7 @@ are not supported yet, unfortunately
 Comments are only saved in q source file and completely discarded in compiled qb.
 Keep in mind that if you don't tick the "remove trailing new lines" checkbox, qb file will contain an extra newline opcode for every comment line.
 
-## Hash symbol
+## Hash symbols
 _Trivia: Neversoft used a variant of crc32 hashing algorithm to create a kind of hash map of every single object name in the game. This allows to find objects by just comparing 2 uint values instead of entire strings. This, however, is vulnerable to unintended collisions, when 2 different strings generate same checksum._
 
 Every string that was not recognized as a keyword or operator will be turned into a "hash symbol".
