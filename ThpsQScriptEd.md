@@ -2,7 +2,7 @@
 
 Keep in mind that this project focuses on THPS3, you can try it with other games, but don't really expect it to work due to newer unimplemented opcodes (refer to compatibility page below).
 
-**Disclaimer**: _This tool is not ready for production. Do not edit important files without a backup. This tool is provided as is and there are no any guarantees given. Use this tool at your own risk._
+**Disclaimer**: _This tool is not ready for production. Do not edit important files without a backup. This tool is provided as is and there are no any guarantees given. Use this tool at your own risk. We did however use it extensively while working on opensourced LevelMod, so it's still reliable to some degree, if you know the quirks._
 
 * [[Understanding qScript|ThpsQScriptEd\Understanding qScript]]
 * [[qScript syntax reference|ThpsQScriptEd\Syntax Reference]]
