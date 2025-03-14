@@ -29,5 +29,5 @@ User can choose an external editor to edit the script. Click Browse... button, l
 Once set up, Send to external editor button will save a text file to a temp location, open that file in an external editor and lock the ThpsQScriptEd input. Once you close the external editor, the temp file will be reloaded to the tool, so you can compile the edited script.
 
 ## Minimum QB mode
-Sets up the minimum QB compatibility mode on export.
-**Not properly implemented, the supported modes are mostly thps3 and partially th4/ug1**
+Sets up the minimum QB compatibility mode on export.  
+__Not properly implemented, the supported modes are mostly thps3 and partially th4/ug1__
