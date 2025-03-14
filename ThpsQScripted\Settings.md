@@ -30,4 +30,4 @@ Once set up, Send to external editor button will save a text file to a temp loca
 
 ## Minimum QB mode
 Sets up the minimum QB compatibility mode on export.  
-__Not properly implemented, the supported modes are mostly thps3 and partially th4/ug1__
+_Not properly implemented, the supported modes are mostly thps3 and partially th4/ug1_
