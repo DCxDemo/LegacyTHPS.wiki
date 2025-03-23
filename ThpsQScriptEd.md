@@ -10,6 +10,7 @@ Keep in mind that this project focuses on THPS3, you can try it with other games
 * [[Settings|ThpsQScripted\Settings]]
 * [[Compatibility|ThpsQScriptEd\Compatibility]]
 * [[Opcode reference|ThpsQScriptEd\Opcode Reference]]
+* [[Syntax customization|ThpsQScriptEd\Syntax customization]]
 
 ## Project trivia
 Core code was written back in 2016-2018, tracing back to even earlier attempts in Delphi and C#. More recent changes were made to aid LevelMod patching during the COVID-19 days.
