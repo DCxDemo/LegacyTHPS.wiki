@@ -12,7 +12,7 @@
 |0x05|Array | THPS3 | Array opening bracket |
 |0x06|End Array | THPS3 | Array closing bracket |
 |0x07|Equals | THPS3 | Equals operator (=) |
-|0x08|Property | THPS4 | Class property accessor |
+|0x08|Property | THPS4 | Class property accessor (.) |
 |0x09|Comma | THPS4 | Array elements separator |
 |0x0A|Subtraction| THPS4 | Math: subtraction (-) |
 |0x0B|Addition| THPS4 | Math: addition (+) |
@@ -56,11 +56,21 @@
 |0x31|Reserved?| ? | |
 |0x32|Or|THPS4?|Logical addition (OR)|
 |0x33|And|THPS4?|Logical multiplication (AND)|
+|0x34|Xor|THPS4?|Logical exclusive OR (XOR)|
+|0x35|Shl|THPS4?|Shift left (SHL)|
+|0x36|Shr|THPS4?|Shift right (SHR)|
+|0x37|random2|THPS3|Random, using secondary random seed|
+|0x38|randomrange2|THPS3|RandomRange, using secondary random seed|
 |0x39|Not|THPS4?|Logical negation (NOT)|
+|0x3A|Reserved?| ? | |
+|0x3B|Reserved?| ? | |
 |0x3C|Switch| THPS4? | Switch clause opening operator|
 |0x3D|End Switch| THPS4? | Switch clause closing operator|
 |0x3E|Case| THPS4? | Switch clause condition operator|
 |0x3F|Default| THPS4? | Switch clause default branch operator|
+|0x40|RandomNoRepeat| ? | |
+|0x41|RandomPermute| ? | |
+|0x42|Member| THPS4 | Class member (:)|
 |0x47|If jump| THUG2 | If clause opening operator with the jump offset |
 |0x48|Else jump| THUG2 | If clause otherwise operator with the jump offset |
 |0x49|End switch jump? | THUG2 | Switch clause closing operator with offset?? |
