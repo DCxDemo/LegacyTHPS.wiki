@@ -1,4 +1,4 @@
-**ThpsQScripted** is meant to be a fast and lightweight qScript editor. Main goal for this project is to fully support the original Neversoft qScript syntax with some quality of life improvements.
+**ThpsQScriptEd** is meant to be a fast and lightweight qScript editor. Main goal for this project is to fully support the original Neversoft qScript syntax with some quality of life improvements.
 
 Keep in mind that this project focuses on THPS3, you can try it with other games, but don't really expect it to work due to newer unimplemented opcodes (refer to compatibility page below).
 
@@ -14,9 +14,7 @@ Keep in mind that this project focuses on THPS3, you can try it with other games
 ## Project trivia
 Core code was written back in 2016-2018, tracing back to even earlier attempts in Delphi and C#. More recent changes were made to aid LevelMod patching during the COVID-19 days.
 
-Be aware that the codebase is messy, contains bits of older implementations and even 2 separate qb parsing classes - i don't really remember if both are used now and if you can safely throw one of them away.
-
-There are some unfinished ideas too with random bits of code and files here and there.
+Be aware that the codebase is messy. There are some unfinished ideas too with random bits of code and files here and there.
 
 ## Bug reports
 Use issues to report bugs if found any, but please make sure it's the actual tool bug and not something like a missing closing bracket. Provide a minimum viable script to reproduce the problem along with your report.
