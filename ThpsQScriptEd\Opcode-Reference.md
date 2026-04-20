@@ -6,7 +6,7 @@
 |---|---|---|---|
 |0x00|Terminator | THPS3 | End of the script |
 |0x01|Line feed | THPS3 | End of the line (stores no additional values. Used in later games. |
-|0x02|Debug line feed | THPS3 | End of the script (stores additional debug int value) ). Used in earlier games. |
+|0x02|Debug line feed | THPS3 | End of the line (stores additional debug int value) ). Used in earlier games. |
 |0x03|Struct | THPS3 | Struct opening bracket |
 |0x04|End Struct | THPS3 | Struct closing bracket |
 |0x05|Array | THPS3 | Array opening bracket |
